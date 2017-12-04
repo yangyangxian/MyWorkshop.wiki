@@ -7,5 +7,5 @@
 **Status: Backlog**: It will not not added to any project, since sometimes it is just a note or idea that may be excluded from issues in future.    
 **Status: Grooming**: It is in progress of requirement analysis and will be implemented sooner. It will be added to project `To Do `list.    
 **Status: In Progress**: It will be added to `Doing` list.    
-**Status: Done**: It will be added to `Done` list. This commit code date is the date to calculate the reward. Please do this action after you make sure you've completed the task.\
+**Status: Done**: It will be added to `Done` list. The last commit code date is the date to calculate the reward. Please do this action after you make sure you've completed the task.\
 **Status: Cancelled**: The issue has been cancelled. You may reopen it and change its statues later.
