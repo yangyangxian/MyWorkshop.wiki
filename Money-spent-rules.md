@@ -5,7 +5,7 @@ Things that meet anyone of the following criteria will not be under this budget 
 * Its price is under `50RMB`. But only six purchases is allowed every month.
 * Its price is under and offers new functions. The total number for this is `10500RMB` every year. If the money is not enough, the budgt for EIP can be used here.
 
-But how judge one item is Experience Improvement item or not?
+But how to judge if one item is Experience Improvement item or not?
 
 Can the tasks that accomplished by the new item be done by the items you already have?
 
